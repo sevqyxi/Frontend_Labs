@@ -1,0 +1,40 @@
+
+body {
+  font-family: "Times New Roman", serif;
+  margin: 30px;
+}
+
+#element7,
+.element8 {
+  cursor: pointer;
+}
+
+.active-first {
+  background-color: blue;
+  color: white;
+}
+
+.active-second {
+  background-color: lime;
+  color: black;
+}
+
+#image-container img {
+  display: block;
+  margin-top: 15px;
+  max-width: 100%;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style-position: inside;
+}
