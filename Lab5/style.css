@@ -1,0 +1,163 @@
+
+body {
+    font-family: Georgia, serif;
+    margin: 40px;
+}
+
+/* Розташування завдань */
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 60px;
+    align-items: start;
+}
+
+main > h2 {
+    grid-column: 1 / -1;
+    margin: 0 0 40px;
+}
+
+main > h3 {
+    grid-column: 1;
+    grid-row: 2;
+    margin: 0 0 25px;
+}
+
+#studentForm {
+    grid-column: 1;
+    grid-row: 3;
+}
+
+#resultSection {
+    grid-column: 1;
+    grid-row: 4;
+    margin-top: 30px;
+}
+
+#task2 {
+    grid-column: 2;
+    grid-row: 2 / 5;
+}
+
+#task2 h3 {
+    margin: 0 0 25px;
+}
+
+/* Форма */
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 280px;
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+input.error {
+    border: 2px solid red;
+    background-color: #fff0f0;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+/* Таблиця результатів */
+
+#resultSection[hidden] {
+    display: none;
+}
+
+#resultSection h3 {
+    margin: 0 0 20px;
+}
+
+#resultTable {
+    border-collapse: collapse;
+    width: 320px;
+}
+
+#resultTable td {
+    border: 1px solid #aaa;
+    padding: 10px;
+}
+
+#resultTable td:first-child {
+    font-weight: bold;
+    background-color: #f5f5f5;
+}
+
+/* Палітра кольорів */
+
+.color-picker {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.color-picker label {
+    margin: 0;
+}
+
+#tableColor {
+    width: 70px;
+    height: 40px;
+    padding: 2px;
+    cursor: pointer;
+}
+
+/* Інтерактивна таблиця 6x6 */
+
+#colorTable {
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+#colorTable td {
+    width: 55px;
+    height: 55px;
+    border: 1px solid #999;
+    text-align: center;
+    font-size: 16px;
+}
+
+#colorTable .active-cell {
+    border: 2px solid #333;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Адаптивність */
+
+@media (max-width: 850px) {
+    main {
+        display: block;
+    }
+
+    main > h2 {
+        margin-bottom: 40px;
+    }
+
+    #task2 {
+        margin-top: 40px;
+    }
+}

@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меджитова Севіль, ІО-46, Лабораторна №5, Варіант 1</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <h2>Лабораторна робота №5</h2>
+        <h3>Форма для заповнення даних</h3>
+
+        <form id="studentForm" novalidate>
+            <div class="form-group">
+                <label for="fullName">ПІБ</label>
+                <input type="text" id="fullName"
+                       placeholder="ПІБ">
+            </div>
+
+            <div class="form-group">
+                <label for="variant">Варіант</label>
+                <input type="text" id="variant"
+                       placeholder="Варіант">
+            </div>
+
+            <div class="form-group">
+                <label for="group">Група</label>
+                <input type="text" id="group"
+                       placeholder="Група">
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Телефон</label>
+                <input type="text" id="phone"
+                       placeholder="Телефон">
+            </div>
+
+            <div class="form-group">
+                <label for="idCard">ID-card</label>
+                <input type="text" id="idCard"
+                       placeholder="ID-card">
+            </div>
+
+            <div class="form-actions">
+                <button type="submit">Підтвердити</button>
+                <button type="button" id="autofillBtn">Автозаповнення</button>
+                <button type="reset">Очистити</button>
+            </div>
+        </form>
+
+        <section id="resultSection" hidden>
+            <h3>Введені дані</h3>
+            <table id="resultTable">
+                <tbody></tbody>
+            </table>
+        </section>
+
+        </form>
+
+
+        <section id="task2">
+            <h3>Інтерактивна таблиця</h3>
+
+            <div class="color-picker">
+                <label for="tableColor">Оберіть колір:</label>
+                <input type="color" id="tableColor" value="#8b5cf6">
+            </div>
+
+            <table id="colorTable">
+                <tbody></tbody>
+            </table>
+        </section>
+
+    </main>
+</body>
+</html>
