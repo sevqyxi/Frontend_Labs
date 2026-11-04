@@ -1,7 +1,7 @@
 
 body {
     font-family: Georgia, serif;
-    background-color: #fdf0f2;
+    background-color: #f5d5da;
     background-image:
         radial-gradient(circle, #79616b 5.5px, transparent 6px),
         radial-gradient(circle, #79616b 5.5px, transparent 6px);
@@ -18,7 +18,7 @@ main {
     max-width: 600px;
     margin: 0 auto;
     padding: 40px;
-    background-color: white;
+    background-color: rgb(245, 233, 233);
     border-radius: 16px;
     text-align: center;
     box-sizing: border-box;
