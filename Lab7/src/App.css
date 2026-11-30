@@ -1,0 +1,92 @@
+body {
+  font-family: "Times New Roman", serif;
+  margin: 30px;
+}
+
+#element7,
+.element8 {
+  cursor: pointer;
+}
+
+.active-first {
+  background-color: blue;
+  color: white;
+}
+
+.active-second {
+  background-color: lime;
+  color: black;
+}
+
+#image-container img {
+  display: block;
+  margin-top: 15px;
+  max-width: 100%;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons button {
+  margin-right: 5px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+ul {
+  list-style-position: inside;
+}
+
+.goods-section {
+  margin-top: 60px;
+  padding: 40px;
+  background-color: #f2f0e9;
+  color: #34342f;
+  font-family: Georgia, serif;
+}
+
+.goods-section h2 {
+  font-size: 36px;
+  font-weight: normal;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.goods-description {
+  text-align: center;
+  color: #77776b;
+  font-style: italic;
+  margin-bottom: 40px;
+}
+
+.goods-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.goods-card {
+  padding-bottom: 15px;
+  border-bottom: 1px solid #c9c5ba;
+}
+
+.goods-card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.goods-card h3 {
+  font-size: 18px;
+  font-weight: normal;
+  margin: 15px 0 8px;
+}
+
+.goods-card p {
+  font-size: 16px;
+  color: #66695a;
+  margin: 0;
+}

@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "./static/css/main.33a89b42.css",
+    "main.js": "./static/js/main.46e1af83.js",
+    "static/js/453.d439ebd7.chunk.js": "./static/js/453.d439ebd7.chunk.js",
+    "static/media/husavik_image.jpg": "./static/media/husavik_image.b97a2eb54f153449739b.jpg",
+    "static/media/camera.jpg": "./static/media/camera.d78c0a1d64a065c4ac7f.jpg",
+    "static/media/notebook.jpg": "./static/media/notebook.95f22014241a996f052b.jpg",
+    "static/media/teapot.jpg": "./static/media/teapot.27462abdefec999dd3a6.jpg",
+    "static/media/book.jpg": "./static/media/book.a59497e29133e2929421.jpg",
+    "static/media/pen.jpg": "./static/media/pen.f40afa06b751eee0c4b8.jpg",
+    "static/media/ipod.jpg": "./static/media/ipod.527408616ffb0c78943c.jpg",
+    "index.html": "./index.html",
+    "main.33a89b42.css.map": "./static/css/main.33a89b42.css.map",
+    "main.46e1af83.js.map": "./static/js/main.46e1af83.js.map",
+    "453.d439ebd7.chunk.js.map": "./static/js/453.d439ebd7.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.33a89b42.css",
+    "static/js/main.46e1af83.js"
+  ]
+}
