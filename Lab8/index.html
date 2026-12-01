@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меджитова Севіль, ІО-46, Лабораторна №8, Варіант 16</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Верхня смужка: соцмережі, контакти, вхід -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <ul class="socials">
+          <li><a href="#" aria-label="Twitter"><img src="icons/twitter-logo.svg" alt=""></a></li>
+          <li><a href="#" aria-label="Facebook"><img src="icons/facebook-logo.svg" alt=""></a></li>
+          <li><a href="#" aria-label="Instagram"><img src="icons/instagram-logo.svg" alt=""></a></li>
+        </ul>
+        <a class="contact" href="mailto:hello@onlineedu.com">
+          <img src="icons/envelope-simple.svg" alt="">
+          hello@onlineedu.com
+        </a>
+        <a class="contact" href="tel:+380441234567">+38 044 123 45 67</a>
+      </div>
+
+      <div class="topbar-right">
+        <a href="#"><img src="icons/lock.svg" alt="">Login</a>
+        <a href="#"><img src="icons/user.svg" alt="">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Шапка: логотип, меню, пошук -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <img src="icons/book-bookmark.svg" alt="">
+        OnlineEdu
+      </a>
+
+      <nav>
+        <ul class="menu">
+          <li><a href="#" class="active">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#courses">Courses</a></li>
+          <li><a href="#teachers">Instructors</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </nav>
+
+      <form class="search" action="#">
+        <input type="text" placeholder="Search Courses" aria-label="Search Courses">
+        <button type="submit" aria-label="Search">
+          <img src="icons/magnifying-glass.svg" alt="">
+        </button>
+      </form>
+    </div>
+  </header>
+
+  <main>
+    <!-- Головний банер -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-box">
+          <div class="hero-text">
+            <p class="subtitle">Popular Online Courses</p>
+            <h1>The New Way To Learn Properly With Us!</h1>
+          </div>
+          <img class="hero-img" src="images/hero.png" alt="Smiling student">
+        </div>
+      </div>
+    </section>
+
+    <!-- Категорії -->
+    <section class="categories">
+      <div class="container">
+        <p class="subtitle">Popular Online Courses</p>
+        <h2 class="section-title">Let's Browse All Categories</h2>
+
+        <div class="cards-3">
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/palette.svg" alt=""></div>
+            <h3>Web Design</h3>
+            <p>Learn colors, typography and layout to create clean and friendly websites.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/desktop-tower.svg" alt=""></div>
+            <h3>App Development</h3>
+            <p>Build your first web and mobile applications step by step from scratch.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/film-reel.svg" alt=""></div>
+            <h3>Video Editing</h3>
+            <p>Cut, color and edit videos that tell a story and keep viewers watching.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/user-sound.svg" alt=""></div>
+            <h3>Digital Marketing</h3>
+            <p>Discover how to promote products online and reach the right audience.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/clipboard-text.svg" alt=""></div>
+            <h3>SEO Marketing</h3>
+            <p>Understand search engines and help websites appear on the first page.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+
+          <article class="category-card">
+            <div class="icon-box"><img src="icons/lightbulb-filament.svg" alt=""></div>
+            <h3>Content Writing</h3>
+            <p>Write clear and useful texts for blogs, websites and social media.</p>
+            <a href="#" class="read-more">Read More &raquo;</a>
+          </article>
+        </div>
+
+        <div class="center">
+          <a href="#" class="btn">Find More Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Статистика -->
+    <section class="stats">
+      <div class="container stats-inner">
+        <div class="stat">
+          <img src="icons/laptop.svg" alt="">
+          <p><strong>1050+</strong> Topics</p>
+        </div>
+        <div class="stat">
+          <img src="icons/bookmarks-simple.svg" alt="">
+          <p><strong>640+</strong> Lessons</p>
+        </div>
+        <div class="stat">
+          <img src="icons/file-plus.svg" alt="">
+          <p><strong>280+</strong> Tests</p>
+        </div>
+        <div class="stat">
+          <img src="icons/browsers.svg" alt="">
+          <p><strong>95+</strong> Courses</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Популярні курси -->
+    <section class="courses" id="courses">
+      <div class="container">
+        <p class="subtitle">Most Popular Courses Of This Week</p>
+        <h2 class="section-title">Our Popular Courses</h2>
+
+        <div class="cards-3">
+          <article class="course-card">
+            <img class="course-img" src="images/course-1.jpg" alt="Designer working with a moodboard">
+            <div class="course-body">
+              <h3>Graphic Design</h3>
+              <div class="course-row">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="small">12 Reviews</span>
+              </div>
+              <div class="course-row">
+                <span class="meta">
+                  <span><img src="icons/user.svg" alt="">562</span>
+                  <span><img src="icons/heart.svg" alt="">318</span>
+                </span>
+                <span class="price">Free</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img class="course-img" src="images/course-2.jpg" alt="Developer working with code">
+            <div class="course-body">
+              <h3>Web Development</h3>
+              <div class="course-row">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="small">20 Reviews</span>
+              </div>
+              <div class="course-row">
+                <span class="meta">
+                  <span><img src="icons/user.svg" alt="">740</span>
+                  <span><img src="icons/heart.svg" alt="">415</span>
+                </span>
+                <span class="price">Free</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <img class="course-img" src="images/course-3.jpg" alt="Student working at a computer">
+            <div class="course-body">
+              <h3>Digital Marketing</h3>
+              <div class="course-row">
+                <span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                <span class="small">9 Reviews</span>
+              </div>
+              <div class="course-row">
+                <span class="meta">
+                  <span><img src="icons/user.svg" alt="">389</span>
+                  <span><img src="icons/heart.svg" alt="">207</span>
+                </span>
+                <span class="price">Free</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="center">
+          <a href="#" class="btn">Find More Courses</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Викладачі -->
+    <section class="teachers" id="teachers">
+      <div class="container">
+        <p class="subtitle">More About Our Faculty</p>
+        <h2 class="section-title">Our Best Teachers</h2>
+
+        <div class="cards-4">
+          <article class="teacher-card">
+            <img src="images/teacher-1.jpg" alt="Emily Carter">
+            <h3>Emily Carter</h3>
+            <p>Faculty</p>
+          </article>
+          <article class="teacher-card">
+            <img src="images/teacher-2.jpg" alt="Daniel Brooks">
+            <h3>Daniel Brooks</h3>
+            <p>Faculty</p>
+          </article>
+          <article class="teacher-card">
+            <img src="images/teacher-3.jpg" alt="Lucas Bennett">
+            <h3>Lucas Bennett</h3>
+            <p>Faculty</p>
+          </article>
+          <article class="teacher-card">
+            <img src="images/teacher-4.jpg" alt="Ryan Mitchell">
+            <h3>Ryan Mitchell</h3>
+            <p>Faculty</p>
+          </article>
+        </div>
+
+        <div class="center">
+          <a href="#" class="btn btn-light">View All Faculty</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
